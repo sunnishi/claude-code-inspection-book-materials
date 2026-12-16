@@ -16,7 +16,9 @@
 
 ## ダウンロード
 
-[v1.1.0 の教材ZIPをダウンロード](https://github.com/sunnishi/claude-code-inspection-book-materials/releases/download/v1.1.0/claude_code_inspection_code.zip)
+第21章の変更検出試験で、短時間にコードを差し替えたときのキャッシュの影響を抑えました。基本試験では39件中15件、追加試験を含めると39件中39件を検出しました。これは教材の変更例を対象にした結果です。
+
+[v1.1.1 の教材ZIPをダウンロード](https://github.com/sunnishi/claude-code-inspection-book-materials/releases/download/v1.1.1/claude_code_inspection_code.zip)
 
 ブラウザーからログインせずに取得できます。書籍の2026年制作版に対応します。ZIPを展開すると `code` フォルダーがあります。`code/README.md` を開き、第3章の環境準備、第4章の初回実行へ進んでください。Releases画面では **claude_code_inspection_code.zip** を選びます。自動表示される Source code のZIPとは異なります。
 
